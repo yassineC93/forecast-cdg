@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/output*.xlsx
+data/*.xlsx
+.DS_Store
+.vscode/
